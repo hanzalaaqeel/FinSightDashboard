@@ -16,14 +16,6 @@ This project reflects industry-standard dashboard development practices while de
 
 ---
 
-# 📊 Dashboard Preview
-
-> *(Add your dashboard screenshot here)*
-
-![FinSight Dashboard](Dashboard.png)
-
----
-
 # 🎯 Objectives
 
 - Analyze financial transaction performance
@@ -155,9 +147,9 @@ I'm continuously building projects that combine finance knowledge with analytica
 
 ## 📬 Connect with Me
 
-- **LinkedIn:** *(Add your LinkedIn URL)*
-- **GitHub:** *(Add your GitHub URL)*
-- **Email:** *(Add your Email)*
+- **LinkedIn:** https://www.linkedin.com/in/hanzalaaqeel/
+- **GitHub:** https://github.com/hanzalaaqeel/
+- **Email:** hanzalaaqeelc6@gmail.com
 
 ---
 
