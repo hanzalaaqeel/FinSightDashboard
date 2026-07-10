@@ -2,6 +2,10 @@
 
 An interactive **Power BI Finance Dashboard** designed to transform raw financial transaction data into meaningful business insights. This project demonstrates how Business Intelligence (BI) tools can be used to analyze financial performance, monitor KPIs, identify trends, and support data-driven decision-making.
 
+![Power BI](https://img.shields.io/badge/Power%20BI-Data%20Visualization-F2C811?logo=powerbi&logoColor=black)
+![Status](https://img.shields.io/badge/Project-Completed-success)
+![License](https://img.shields.io/badge/License-MIT-blue)
+
 ---
 
 ## 📖 Project Overview
